@@ -1,0 +1,4 @@
+project_id = "lmpuhfgtjxstiptagqig"
+
+[functions.analyze-seed-quality]
+verify_jwt = false
